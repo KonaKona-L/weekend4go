@@ -1,0 +1,18 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "周末安排",
+        "navigationBarBackgroundColor": "#f6f7f2",
+        "navigationBarTextStyle": "black"
+      }
+    }
+  ],
+  "globalStyle": {
+    "backgroundColor": "#f6f7f2",
+    "navigationBarBackgroundColor": "#f6f7f2",
+    "navigationBarTextStyle": "black"
+  }
+}
+

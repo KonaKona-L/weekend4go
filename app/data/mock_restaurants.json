@@ -1,0 +1,107 @@
+[
+  {
+    "id": "rest_light_bowl",
+    "name": "青禾轻食·家庭餐厅",
+    "cuisine": "轻食融合菜",
+    "location": {
+      "name": "青禾轻食·家庭餐厅",
+      "address": "朝阳区望京凯德MALL5层",
+      "lat": 39.9910,
+      "lng": 116.4692
+    },
+    "tags": ["低脂", "少油", "儿童友好", "亲子", "可预订"],
+    "open_time": "11:00",
+    "close_time": "21:30",
+    "avg_price": 92,
+    "rating": 4.7,
+    "available_slots": ["17:30", "18:00", "18:30"],
+    "queue_minutes_by_slot": {
+      "17:30": 0,
+      "18:00": 5,
+      "18:30": 12
+    },
+    "low_fat_score": 9.5,
+    "kid_friendly_score": 9.0,
+    "social_score": 6.5,
+    "description": "有低卡套餐、儿童餐椅和少油做法，离亲子乐园车程短。"
+  },
+  {
+    "id": "rest_yunnan",
+    "name": "云朵菌菇汽锅鸡",
+    "cuisine": "云南菜",
+    "location": {
+      "name": "云朵菌菇汽锅鸡",
+      "address": "朝阳区望京新世界百货6层",
+      "lat": 39.9955,
+      "lng": 116.4709
+    },
+    "tags": ["低脂", "少油", "朋友", "可预订", "拍照"],
+    "open_time": "11:00",
+    "close_time": "22:00",
+    "avg_price": 117,
+    "rating": 4.6,
+    "available_slots": ["17:30", "18:30", "19:00"],
+    "queue_minutes_by_slot": {
+      "17:30": 0,
+      "18:00": 25,
+      "18:30": 0
+    },
+    "low_fat_score": 8.4,
+    "kid_friendly_score": 7.2,
+    "social_score": 8.1,
+    "description": "菌菇、汽锅鸡和蔬菜选择多，口味清爽。"
+  },
+  {
+    "id": "rest_bistro",
+    "name": "小满Bistro望京店",
+    "cuisine": "西餐小酒馆",
+    "location": {
+      "name": "小满Bistro望京店",
+      "address": "朝阳区悠乐汇A座1层",
+      "lat": 39.9925,
+      "lng": 116.4716
+    },
+    "tags": ["朋友", "聚会", "拍照", "多人", "可预订"],
+    "open_time": "11:30",
+    "close_time": "23:00",
+    "avg_price": 156,
+    "rating": 4.8,
+    "available_slots": ["17:30", "18:00", "18:30", "19:00"],
+    "queue_minutes_by_slot": {
+      "17:30": 0,
+      "18:00": 0,
+      "18:30": 8,
+      "19:00": 15
+    },
+    "low_fat_score": 6.6,
+    "kid_friendly_score": 5.0,
+    "social_score": 9.4,
+    "description": "4人桌好订，菜品适合分享，适合朋友局收尾。"
+  },
+  {
+    "id": "rest_hotpot",
+    "name": "热辣山城火锅",
+    "cuisine": "火锅",
+    "location": {
+      "name": "热辣山城火锅",
+      "address": "朝阳区酒仙桥路甲12号",
+      "lat": 39.9844,
+      "lng": 116.4917
+    },
+    "tags": ["朋友", "多人", "排队", "夜宵"],
+    "open_time": "11:00",
+    "close_time": "01:00",
+    "avg_price": 142,
+    "rating": 4.5,
+    "available_slots": ["19:30", "20:00"],
+    "queue_minutes_by_slot": {
+      "17:30": 55,
+      "18:00": 70,
+      "18:30": 80
+    },
+    "low_fat_score": 3.2,
+    "kid_friendly_score": 4.6,
+    "social_score": 8.8,
+    "description": "气氛足但排队长，不适合作为首选。"
+  }
+]

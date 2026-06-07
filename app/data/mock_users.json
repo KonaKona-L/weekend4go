@@ -1,0 +1,50 @@
+[
+  {
+    "user_id": "user_ming",
+    "name": "小明",
+    "home": {
+      "name": "小明家",
+      "address": "北京市朝阳区望京SOHO附近",
+      "lat": 39.9967,
+      "lng": 116.4802
+    },
+    "family_members": [
+      {
+        "relation": "wife",
+        "name": "老婆",
+        "tags": ["减肥", "低脂", "少油"]
+      },
+      {
+        "relation": "child",
+        "name": "孩子",
+        "age": 5,
+        "tags": ["亲子", "儿童友好"]
+      }
+    ],
+    "friend_group": [
+      {
+        "name": "小明",
+        "gender": "male"
+      },
+      {
+        "name": "小张",
+        "gender": "male"
+      },
+      {
+        "name": "小李",
+        "gender": "female"
+      },
+      {
+        "name": "小王",
+        "gender": "female"
+      }
+    ],
+    "preferences": {
+      "max_distance_km": 8,
+      "budget_per_person": 220,
+      "transport_mode": "taxi",
+      "default_start_time": "14:00"
+    }
+  }
+]
+

@@ -1,0 +1,135 @@
+[
+  {
+    "id": "poi_kids_lego",
+    "name": "蓝盒子亲子探索乐园",
+    "category": "亲子乐园",
+    "location": {
+      "name": "蓝盒子亲子探索乐园",
+      "address": "朝阳区望京合生麒麟新天地3层",
+      "lat": 40.0031,
+      "lng": 116.4744
+    },
+    "tags": ["亲子", "儿童", "室内", "体力适中", "5岁适合"],
+    "open_time": "10:00",
+    "close_time": "21:00",
+    "duration_minutes": 120,
+    "price_per_person": 98,
+    "rating": 4.7,
+    "stock": 42,
+    "indoor": true,
+    "family_score": 9.6,
+    "friend_score": 3.0,
+    "description": "室内亲子互动、积木搭建和轻体能项目，适合5岁孩子下午放电。"
+  },
+  {
+    "id": "poi_science",
+    "name": "未来光影科学馆",
+    "category": "展馆",
+    "location": {
+      "name": "未来光影科学馆",
+      "address": "朝阳区酒仙桥路798艺术区内",
+      "lat": 39.9842,
+      "lng": 116.4925
+    },
+    "tags": ["亲子", "科普", "室内", "展览", "拍照"],
+    "open_time": "10:00",
+    "close_time": "20:30",
+    "duration_minutes": 105,
+    "price_per_person": 88,
+    "rating": 4.6,
+    "stock": 18,
+    "indoor": true,
+    "family_score": 8.9,
+    "friend_score": 7.2,
+    "description": "沉浸式光影和简单科普互动，亲子和朋友都能玩。"
+  },
+  {
+    "id": "poi_art_798",
+    "name": "798周末新展路线",
+    "category": "展览",
+    "location": {
+      "name": "798周末新展路线",
+      "address": "朝阳区酒仙桥路798艺术区",
+      "lat": 39.9848,
+      "lng": 116.4932
+    },
+    "tags": ["朋友", "展览", "拍照", "citywalk", "室内"],
+    "open_time": "11:00",
+    "close_time": "19:00",
+    "duration_minutes": 110,
+    "price_per_person": 68,
+    "rating": 4.8,
+    "stock": 64,
+    "indoor": true,
+    "family_score": 6.5,
+    "friend_score": 9.5,
+    "description": "两到三个小展串联，动线轻松，适合朋友聊天拍照。"
+  },
+  {
+    "id": "poi_boardgame",
+    "name": "不鸽桌游社望京店",
+    "category": "桌游",
+    "location": {
+      "name": "不鸽桌游社望京店",
+      "address": "朝阳区阜通东大街悠乐汇B座",
+      "lat": 39.9928,
+      "lng": 116.4707
+    },
+    "tags": ["朋友", "桌游", "室内", "轻松", "社交"],
+    "open_time": "12:00",
+    "close_time": "23:00",
+    "duration_minutes": 150,
+    "price_per_person": 72,
+    "rating": 4.7,
+    "stock": 20,
+    "indoor": true,
+    "family_score": 2.0,
+    "friend_score": 9.2,
+    "description": "4人桌游包间，店员能带规则，雨天也稳。"
+  },
+  {
+    "id": "poi_market",
+    "name": "方恒小吃街轻量Citywalk",
+    "category": "citywalk",
+    "location": {
+      "name": "方恒小吃街轻量Citywalk",
+      "address": "朝阳区阜通东大街方恒购物中心周边",
+      "lat": 39.9922,
+      "lng": 116.4741
+    },
+    "tags": ["朋友", "citywalk", "小吃街", "轻松", "拍照"],
+    "open_time": "10:30",
+    "close_time": "22:00",
+    "duration_minutes": 60,
+    "price_per_person": 35,
+    "rating": 4.4,
+    "stock": 999,
+    "indoor": false,
+    "family_score": 5.0,
+    "friend_score": 8.4,
+    "description": "短距离散步和小吃打卡，不占体力，适合晚饭前垫一下。"
+  },
+  {
+    "id": "poi_bookstore",
+    "name": "绘本星球儿童书店",
+    "category": "书店",
+    "location": {
+      "name": "绘本星球儿童书店",
+      "address": "朝阳区望京凯德MALL4层",
+      "lat": 39.9912,
+      "lng": 116.4695
+    },
+    "tags": ["亲子", "儿童", "轻松", "室内", "休息"],
+    "open_time": "10:00",
+    "close_time": "21:30",
+    "duration_minutes": 45,
+    "price_per_person": 25,
+    "rating": 4.5,
+    "stock": 999,
+    "indoor": true,
+    "family_score": 8.0,
+    "friend_score": 2.0,
+    "description": "晚饭前的安静缓冲，孩子能翻绘本，大人能休息。"
+  }
+]
+

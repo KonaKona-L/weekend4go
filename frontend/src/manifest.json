@@ -1,0 +1,22 @@
+{
+  "name": "Weekend4Go",
+  "appid": "__UNI__WEEKEND4GO",
+  "description": "周末本地活动规划与执行 Agent",
+  "versionName": "0.1.0",
+  "versionCode": "1",
+  "transformPx": false,
+  "h5": {
+    "title": "Weekend4Go",
+    "router": {
+      "mode": "hash"
+    }
+  },
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false
+    },
+    "usingComponents": true
+  }
+}
+
